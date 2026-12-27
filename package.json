@@ -1,0 +1,24 @@
+{
+  "name": "cron-clash",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI to detect cron schedule collisions, stampedes, and syntax errors across GitHub Actions, Vercel, and crontabs.",
+  "type": "module",
+  "bin": {
+    "cron-clash": "./bin/cron-clash.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "cron",
+    "schedule",
+    "github-actions",
+    "vercel",
+    "cli",
+    "collision"
+  ],
+  "license": "MIT"
+}
